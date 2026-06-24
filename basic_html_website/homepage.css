@@ -1,0 +1,34 @@
+.sfont{
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+#nav{
+    display: flex;
+    flex-direction: row;
+    justify-content: end;
+}
+
+#nav div{
+    margin: 0.9%;
+}
+
+#nav h3{
+    justify-content: start;
+    margin: 0.9%;
+    color: red;
+}
+
+h1{
+    size: 200px;
+    text-align: center;
+}
+
+header h4{
+    text-align: center;
+}
+
+.middle{
+    display: flex;
+    flex-direction: row;
+    
+}
