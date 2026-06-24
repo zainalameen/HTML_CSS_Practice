@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+</head>
+
+<body>
+
+    <header>
+        <nav>
+            <ul>
+                <li><a href="">Home</a></li>
+                <li><a href="/basic_html_website/projects.html">Projects</a></li>
+                <li><a href="/basic_html_website/articles.html">Articles</a></li>
+                <li><a href="/basic_html_website/contact.html">Contact</a></li>
+            </ul>
+        </nav>
+
+        <h1>Frontened Developer</h1>
+        <h4>html only without proper layout, no styling</h4>
+    </header>
+    <hr>
+
+
+    <aside>
+        <h3>Projects</h3>
+        <br>
+        <ul>
+            <li>HTML Only Portofolio</li>
+            <hr>
+            <li>Calculator</li>
+            <hr>
+            <li>Quiz App</li>
+            <hr>
+            <li>Countdown Timer</li>
+            <hr>
+            <li>Product Upcoming Page</li>
+        </ul>
+
+    </aside>
+
+
+    <section>
+
+            <h3>Work Experience</h3>
+            <br>
+            <h4>roadmap.sh</h4>
+            <p>Solved all frontend projects</p>
+            <a href="">Visit my Profile</a>
+
+            <hr>
+            <h4>OpenSource Work</h4>
+            <p>Contributed to 50 opensource projects. Made my own projects with 200 GitHub Stars.</p>
+            <a>Visit my GitHub Profile</a>
+       
+    </section>
+
+    <aside>
+        <h3>Education</h3>
+        <p>Graduated with 3.76 out of 4 CGPA. Won Acme Hackathon. Organized 30 sessions.</p>
+        <br>
+        <p>Courses I took:</p> <br> 
+        <p>
+            - OOP
+            - Data Structures
+            - Web Engineering
+            - A.I
+            - HCI
+            - Computer Graphics
+            - DMS
+            - DDS
+            - Discrete Math
+        </p>
+    </aside>
+    <hr>
+
+    <section>
+        <div>
+            <p>John doe was a brilliant student; always stood out with his assignments. </p>
+            <br>
+            <p>Jane Doe <br> Assistant Professor</p>
+        </div>
+
+        <div>
+            <p>John doe was a brilliant student; always stood out with his assignments. </p>
+            <br>
+            <p>Jane Doe <br> Assistant Professor</p>
+        </div>
+
+        <div>
+            <p>John doe was a brilliant student; always stood out with his assignments. </p>
+            <br>
+            <p>Jane Doe <br> Assistant Professor</p>
+        </div>
+
+    </section>
+
+
+
+    <footer>
+        <h3> all rights reserved 2026</h3>
+    </footer>
+
+</script>
+</body>
+
+
+
+</html>
