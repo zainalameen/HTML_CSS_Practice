@@ -8,14 +8,14 @@
     justify-content: end;
 }
 
-#nav div{
+#nav *{
     margin: 0.9%;
 }
 
-#nav h3{
-    justify-content: start;
-    margin: 0.9%;
+#zain{
     color: red;
+    justify-self: flex-start;
+    margin-right: 50%;
 }
 
 h1{
@@ -28,7 +28,67 @@ header h4{
 }
 
 .middle{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+
+}
+
+aside .project{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 0%;
+}
+
+hr{
+    width: 100%;
+}
+
+.projects, .work_exp, .edu{
+    border: medium solid black;
+}
+
+.projects{
+    border-right: 0;
+}
+
+.edu{
+    border-left: 0;
+}
+
+.projects h3, .edu, .exp_2, .exp_1{
+    padding: 10%;
+}
+
+.exp_2{
+    border-top: medium solid black;
+}
+.review{
+    padding: 5%;
+}
+
+.reviews{
     display: flex;
     flex-direction: row;
-    
+    justify-content: space-evenly;
+
 }
+
+.reviews div{
+    border: 2px solid black;
+    border-radius: 40px;
+    margin: 2%;
+    padding: 2%;
+    width: 30%;
+}
+
+
+footer{
+    text-align: center;
+}
+
+
+
+
+
